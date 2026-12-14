@@ -1,75 +1,721 @@
-# MovieLens top picks (pages 1-2). Order = MovieLens order.
-# Lines starting with # are ignored. Years help pick the right film.
-The Odyssey (2026)
-Bohemian Rhapsody (2018)
-You Can See Everything
-CODA (2021)
-The Father (2020)
-Obsession
-Life Is Beautiful (1997)
-The Trial of the Chicago 7 (2020)
-1917 (2019)
-I Swear (2025)
-Lion (2016)
-Just Mercy (2019)
-Once (2007)
-Wonder (2017)
-Sherlock: The Abominable Bride (2016)
-Capernaum (2018)
-A Man Called Ove (2015)
-Rain Man (1988)
-A Beautiful Mind (2001)
-The Rescue (2021)
-Garden State (2004)
-Catch Me If You Can (2002)
-12 Years a Slave (2013)
-Captain Fantastic (2016)
-The Way Way Back (2013)
-Juno (2007)
-50/50 (2011)
-The Dawn Wall (2017)
-Close (2022)
-Toy Story 3 (2010)
-Molly's Game (2017)
-I Want to Eat Your Pancreas (2017)
-The Big Short (2015)
-King Richard (2021)
-Wake Up Dead Man: A Knives Out Mystery (2025)
-Piper (2016)
-I Origins (2014)
-Missing (2023)
-The Wolf of Wall Street (2013)
-Won't You Be My Neighbor? (2018)
-Gifted (2017)
-Rush (2013)
-David Attenborough: A Life on Our Planet (2020)
-
-# --- page 3 ---
-BlacKkKlansman (2018)
-Attack on Titan: THE LAST ATTACK (2024)
-Spider-Man: Brand New Day (2026)
-Dark Waters (2019)
-Jerry & Marge Go Large (2022)
-Where the Crawdads Sing (2022)
-The Boy in the Striped Pyjamas (2008)
-The Banker (2020)
-Walk the Line (2005)
-Serial (Bad) Weddings (2014)
-The Inventor: Out for Blood in Silicon Valley (2019)
-I Am Sam (2001)
-Ford v Ferrari (2019)
-Bridge of Spies (2015)
-The Promised Land
-Tangerines (2013)
-Ray (2004)
-Elite Squad: The Enemy Within (2010)
-The Help (2011)
-Love, Simon (2018)
-
-# TV series / episodes (need a series catalog, so disabled for now):
-# Band of Brothers
+# Exported from MovieLens
+# The Odyssey (2026)
+tt33764258
+# Bohemian Rhapsody (2018)
+tt1727824
+# You Can See Everything (2026)
+tt45368240
+# The Father (2020)
+tt10272386
+# CODA (2021)
+tt10366460
+# The Trial of the Chicago 7 (2020)
+tt1070874
+# I Swear (2025)
+tt31514146
+# Band of Brothers (2001)
+tt0185906
+# The Big Short (2015)
+tt1596363
+# Lion (2016)
+tt3741834
+# Wonder (2017)
+tt2543472
+# A Beautiful Mind (2001)
+tt0268978
+# Just Mercy (2019)
+tt4916630
+# 1917 (2019)
+tt8579674
+# Sherlock: The Abominable Bride (2016)
+tt3845232
+# Catch Me If You Can (2002)
+tt0264464
+# Once (2007)
+tt0907657
+# Molly's Game (2017)
+tt4209788
+# Life Is Beautiful (1997)
+tt0118799
+# Obsession (2026)
+tt37287335
+# The Night Of (2016)
+tt2401256
 # Adolescence
-# The Night Of
-# The Jinx: The Life and Deaths of Robert Durst
-# Making a Murderer
-# Sherlock: The Final Problem
+tt31806037
+# Capernaum (2018)
+tt8267604
+# A Man Called Ove (2015)
+tt4080728
+# Rain Man (1988)
+tt0095953
+# Wake Up Dead Man: A Knives Out Mystery (2025)
+tt14364480
+# 12 Years a Slave (2013)
+tt2024544
+# The Rescue (2021)
+tt9098872
+# Toy Story 3 (2010)
+tt0435761
+# The Dawn Wall (2017)
+tt7286916
+# Captain Phillips (2013)
+tt1535109
+# King Richard (2021)
+tt9620288
+# The Way Way Back (2013)
+tt1727388
+# Close (2022)
+tt9660502
+# The Wolf of Wall Street (2013)
+tt0993846
+# Won't You Be My Neighbor? (2018)
+tt7681902
+# Garden State (2004)
+tt0333766
+# Captain Fantastic (2016)
+tt3553976
+# I Want to Eat Your Pancreas (2018)
+tt7236034
+# Gifted (2017)
+tt4481414
+# The Usual Suspects (1995)
+tt0114814
+# 12 Angry Men (1997)
+tt0118528
+# Hidden Figures (2016)
+tt4846340
+# Piper (2016)
+tt5613056
+# The Founder (2016)
+tt4276820
+# Missing (2023)
+tt10855768
+# The Night Manager (2016)
+tt1399664
+# David Attenborough: A Life on Our Planet (2020)
+tt11989890
+# BlacKkKlansman (2018)
+tt7349662
+# I Origins (2014)
+tt2884206
+# 50/50 (2011)
+tt1306980
+# Attack on Titan: THE LAST ATTACK (2024)
+tt33175825
+# Spider-Man: Brand New Day (2026)
+tt22084616
+# Dark Waters (2019)
+tt9071322
+# Jerry & Marge Go Large (2022)
+tt8323668
+# Where the Crawdads Sing (2022)
+tt9411972
+# Rush (2013)
+tt1979320
+# The Boy in the Striped Pyjamas (2008)
+tt0914798
+# The Banker (2020)
+tt6285944
+# Sherlock: The Final Problem (2017)
+tt3845892
+# Walk the Line (2005)
+tt0358273
+# Serial (Bad) Weddings (2014)
+tt2800240
+# The Inventor: Out for Blood in Silicon Valley (2019)
+tt8488126
+# I Am Sam (2001)
+tt0277027
+# Ford v Ferrari (2019)
+tt1950186
+# Bridge of Spies (2015)
+tt3682448
+# The Promised Land (2023)
+tt20561198
+# Tangerines (2013)
+tt2991224
+# Ray (2004)
+tt0350258
+# Elite Squad: The Enemy Within (2010)
+tt1555149
+# The Help (2011)
+tt1454029
+# Love, Simon (2018)
+tt5164432
+# Generation War (2013)
+tt1883092
+# The Walk (2015)
+tt3488710
+# Freedom Writers (2007)
+tt0463998
+# Moneyball (2011)
+tt1210166
+# The Map of Tiny Perfect Things (2021)
+tt11080108
+# Juno (2007)
+tt0467406
+# The Jinx: The Life and Deaths of Robert Durst (2015)
+tt4299972
+# Cowspiracy: The Sustainability Secret (2014)
+tt3302820
+# 42 (2013)
+tt0453562
+# The Butler (2013)
+tt1327773
+# Sully (2016)
+tt3263904
+# The Fundamentals of Caring (2016)
+tt2452386
+# Darkest Hour (2017)
+tt4555426
+# Requiem for the American Dream (2015)
+tt3270538
+# Submarine (2011)
+tt1440292
+# Klaus (2019)
+tt4729430
+# Hotel Rwanda (2004)
+tt0395169
+# Dallas Buyers Club (2013)
+tt0790636
+# Argo (2012)
+tt1024648
+# Vice (2018)
+tt6266538
+# The Barkley Marathons: The Race That Eats Its Young (2014)
+tt2400291
+# Like Father, Like Son (2013)
+tt2331143
+# Good Boys (2019)
+tt7343762
+# Incredibles 2 (2018)
+tt3606756
+# Past Lives (2023)
+tt13238346
+# The Impossible (2012)
+tt1649419
+# Harriet (2019)
+tt4648786
+# Instructions Not Included (2013)
+tt2378281
+# The Wild Robot (2024)
+tt29623480
+# Navalny (2022)
+tt17041964
+# Selma (2014)
+tt1020072
+# Senna (2010)
+tt1424432
+# The Hurricane (1999)
+tt0174856
+# The Lives of Others (2006)
+tt0405094
+# AlphaGo (2017)
+tt6700846
+# Inside Job (2010)
+tt1645089
+# Human Planet (2011)
+tt1806234
+# The Zookeeper's Wife (2017)
+tt1730768
+# Seaspiracy (2021)
+tt14152756
+# Monsters, Inc. (2001)
+tt0198781
+# Five Feet Apart (2019)
+tt6472976
+# Come from Away (2021)
+tt7638556
+# Brooklyn (2015)
+tt2381111
+# mid90s (2018)
+tt5613484
+# Black Book (2006)
+tt0389557
+# The Castle (1997)
+tt0118826
+# X+Y (2015)
+tt3149038
+# Land of Mine (2015)
+tt3841424
+# 20 Days in Mariupol (2023)
+tt24082438
+# Big Time Adolescence (2020)
+tt3824648
+# On the Basis of Sex (2018)
+tt4669788
+# The Great Debaters (2007)
+tt0427309
+# The Visitor (2008)
+tt0857191
+# Prayers for Bobby (2009)
+tt1073510
+# Hamilton (2025)
+tt8503618
+# Guy Ritchie's The Covenant (2023)
+tt4873118
+# Shine (1996)
+tt0117631
+# Stuck in Love (2013)
+tt2205697
+# Reign Over Me (2007)
+tt0490204
+# Straight Outta Compton (2015)
+tt1398426
+# The Mauritanian (2021)
+tt4761112
+# John Mulaney: The Comeback Kid (2015)
+tt5069564
+# Wild Wild Country (2018)
+tt7768848
+# The Post (2017)
+tt6294822
+# Office Romance (1977)
+tt0076727
+# Finding Nemo (2003)
+tt0266543
+# Big (1988)
+tt0094737
+# The King's Speech (2010)
+tt1504320
+# Baraka (1992)
+tt0103767
+# The Invite (2026)
+tt14173636
+# Marriage Story (2019)
+tt7653254
+# Secretariat (2010)
+tt1028576
+# Scent of a Woman (1992)
+tt0105323
+# Allied (2016)
+tt3640424
+# The Little Prince (2015)
+tt1754656
+# Despicable Me 2 (2013)
+tt1690953
+# A Royal Affair (2012)
+tt1276419
+# The Pacific (2010)
+tt0374463
+# It's What's Inside (2024)
+tt14577874
+# Living (2022)
+tt9051908
+# Miracles from Heaven (2016)
+tt4257926
+# The Chaos Class (1975)
+tt0252487
+# Cunk on Life (2024)
+tt34874258
+# Harold and Maude (1971)
+tt0067185
+# Precious: Based on the Novel 'Push' by Sapphire (2009)
+tt0929632
+# She Said (2022)
+tt14807308
+# Finding Forrester (2000)
+tt0181536
+# Beautiful Boy (2018)
+tt1226837
+# Hotel Mumbai (2019)
+tt5461944
+# Making a Murderer (2015)
+tt5189670
+# F1 (2025)
+tt16311594
+# Hunt for the Wilderpeople (2016)
+tt4698684
+# American History X (1998)
+tt0120586
+# An Evening with Kevin Smith (2002)
+tt0346952
+# The Kite Runner (2007)
+tt0419887
+# Seven Pounds (2008)
+tt0814314
+# The Adventures of Sherlock Holmes and Doctor Watson: Mortal Fight (1980)
+tt0229922
+# Miss Sloane (2016)
+tt4540710
+# The Ron Clark Story (2006)
+tt0473389
+# Instant Family (2018)
+tt7401588
+# Don't F**k With Cats: Hunting an Internet Killer (2019)
+tt11318602
+# My Fault (2023)
+tt21909764
+# Cruella (2021)
+tt3228774
+# Bill Cunningham New York (2011)
+tt1621444
+# Slumdog Millionaire (2008)
+tt1010048
+# Meru (2015)
+tt2545428
+# Passengers (2016)
+tt1355644
+# The Mitchells vs. the Machines (2021)
+tt7979580
+# Young Hearts (2024)
+tt15245268
+# Dune: Part Two (2024)
+tt15239678
+# Night on Earth (1991)
+tt0102536
+# Hachi: A Dog's Tale (2009)
+tt1028532
+# Courageous (2011)
+tt1630036
+# Air (2023)
+tt16419074
+# Dave Chappelle: The Age of Spin (2017)
+tt6648926
+# McFarland, USA (2015)
+tt2097298
+# Mustang (2015)
+tt3966404
+# The Words (2012)
+tt1840417
+# Derek DelGaudio's In & of Itself (2020)
+tt11916302
+# Dave Chappelle: For What It's Worth (2004)
+tt0424934
+# What Men Talk About (2010)
+tt1595366
+# Home (2009)
+tt1014762
+# American Made (2017)
+tt3532216
+# Don't Worry Darling (2022)
+tt10731256
+# Thirteen Lives (2022)
+tt12262116
+# Detroit (2017)
+tt5390504
+# The Biggest Little Farm (2019)
+tt8969332
+# Louis C.K. 2017 (2017)
+tt6736782
+# Stop Making Sense (1984)
+tt0088178
+# My Sister's Keeper (2009)
+tt1078588
+# Philomena (2013)
+tt2431286
+# LA BOLA NEGRA (2026)
+tt35511966
+# Bad Times at the El Royale (2018)
+tt6628394
+# Hustle (2022)
+tt8009428
+# Larry David: Curb Your Enthusiasm (1999)
+tt0218388
+# My Life as a Zucchini (2016)
+tt2321405
+# Toy Story 5 (2026)
+tt29355505
+# My Sassy Girl (2001)
+tt0293715
+# The Pianist (2002)
+tt0253474
+# Race (2016)
+tt3499096
+# Trumbo (2015)
+tt3203606
+# In July (2000)
+tt0177858
+# A Star Is Born (2018)
+tt1517451
+# The Man Who Knew Infinity (2016)
+tt0787524
+# Don't Look Up (2021)
+tt11286314
+# A Beautiful Day in the Neighborhood (2019)
+tt3224458
+# I, Tonya (2017)
+tt5580036
+# The Alpinist (2021)
+tt11790780
+# Michael (2026)
+tt11378946
+# The Terminal (2004)
+tt0362227
+# Unbroken (2014)
+tt1809398
+# Gentlemen of Fortune (1971)
+tt0068519
+# The Upside (2019)
+tt1987680
+# Riders of Justice (2020)
+tt11655202
+# The Boy Who Harnessed the Wind (2019)
+tt7533152
+# The Normal Heart (2014)
+tt1684226
+# The Postman (1994)
+tt0110877
+# Long Shot (2019)
+tt2139881
+# Roots (1977)
+tt0075572
+# War Dogs (2016)
+tt2005151
+# West of Memphis (2012)
+tt2130321
+# I'm Still Here (2024)
+tt14961016
+# Welcome to the Sticks (2008)
+tt1064932
+# Flipped (2010)
+tt0817177
+# One Life (2023)
+tt13097932
+# Prison Break: The Final Break (2009)
+tt1131748
+# The Guernsey Literary & Potato Peel Pie Society (2018)
+tt1289403
+# The Lizard (2004)
+tt0416960
+# Chasing Mavericks (2012)
+tt1629757
+# Queen of Katwe (2016)
+tt4341582
+# The King of Staten Island (2020)
+tt9686708
+# Les Misérables (2012)
+tt1707386
+# Dave Chappelle: Deep in the Heart of Texas (2017)
+tt6649108
+# The Hundred-Foot Journey (2014)
+tt2980648
+# American Hustle (2013)
+tt1800241
+# Downton Abbey: Christmas Special 2015 (2015)
+tt4419112
+# A Dog's Journey (2019)
+tt8385474
+# As Good as It Gets (1997)
+tt0119822
+# Vikram Vedha (2017)
+tt6148156
+# Dan in Real Life (2007)
+tt0480242
+# Dave Chappelle: Killin' Them Softly (2000)
+tt0251654
+# Rogue One: A Star Wars Story (2016)
+tt3748528
+# The Spanish Apartment (2002)
+tt0283900
+# How to Train Your Dragon: Homecoming (2019)
+tt11112140
+# The Holdovers (2023)
+tt14849194
+# Mr. Church (2016)
+tt4196848
+# No Direction Home: Bob Dylan (2005)
+tt0367555
+# Star Wars: The Force Awakens (2015)
+tt2488496
+# Chef (2014)
+tt2883512
+# Ratatouille (2007)
+tt0382932
+# Cosmos: A Personal Voyage (1980)
+tt0081846
+# A Monster Calls (2016)
+tt3416532
+# Fireproof (2008)
+tt1129423
+# Men, Women & Children (2014)
+tt3179568
+# Dylan Moran: Like, Totally (2006)
+tt1023122
+# Earthlings (2005)
+tt0358456
+# Across the Universe (2007)
+tt0445922
+# The OA
+tt4635282
+# Mr. Holland's Opus (1995)
+tt0113862
+# The Art of Racing in the Rain (2019)
+tt1478839
+# Philadelphia (1993)
+tt0107818
+# The Inglorious Bastards (1978)
+tt0076584
+# Paddleton (2019)
+tt8041276
+# For All Mankind (1989)
+tt0097372
+# Babylon 5
+tt0105946
+# Before We Go (2014)
+tt0443465
+# The Book Thief (2013)
+tt0816442
+# Diner (1982)
+tt0083833
+# The Adjustment Bureau (2011)
+tt1385826
+# Voices from the List (2004)
+tt0405455
+# Cry Freedom (1987)
+tt0092804
+# Concussion (2015)
+tt3322364
+# The Last Waltz (1978)
+tt0077838
+# Partly Cloudy (2009)
+tt1425244
+# A Dog's Purpose (2017)
+tt1753383
+# Dying to Survive (2018)
+tt7362036
+# George Carlin: Life Is Worth Losing (2005)
+tt0484855
+# Frozen Planet (2011)
+tt2092588
+# Perfect Days (2023)
+tt27503384
+# Marley (2012)
+tt1183919
+# Adam (2009)
+tt1185836
+# Everybody's Fine (2009)
+tt0780511
+# Dinner in America (2022)
+tt9058654
+# Welcome, or No Trespassing (1964)
+tt0058022
+# Three Identical Strangers (2018)
+tt7664504
+# A Futile and Stupid Gesture (2018)
+tt5566790
+# The Spectacular Now (2013)
+tt1714206
+# One Flew Over the Cuckoo's Nest (1975)
+tt0073486
+# The Times of Harvey Milk (1984)
+tt0088275
+# Rocketman (2019)
+tt2066051
+# Citizenfour (2014)
+tt4044364
+# Even the Rain (2011)
+tt1422032
+# Finding Dory (2016)
+tt2277860
+# 11.22.63 (2016)
+tt2879552
+# Sing Sing (2024)
+tt28479262
+# The Courier (2020)
+tt8368512
+# Society of the Snow (2023)
+tt16277242
+# Cell 211 (2009)
+tt1242422
+# The Fool (2014)
+tt3560686
+# Pelé: Birth of a Legend (2016)
+tt0995868
+# The Cove (2009)
+tt1313104
+# Guardians of the Galaxy Vol. 2 (2017)
+tt3896198
+# Frances Ha (2013)
+tt2347569
+# What If (2014)
+tt1486834
+# Suzume (2022)
+tt16428256
+# The Graduate (1967)
+tt0061722
+# The Girl Who Played with Fire (2009)
+tt1216487
+# The 100 Year-Old Man Who Climbed Out the Window and Disappeared (2013)
+tt2113681
+# The Good Lie (2014)
+tt2652092
+# Tetris (2023)
+tt12758060
+# Good Luck to You, Leo Grande (2022)
+tt13352968
+# Richard Jewell (2019)
+tt3513548
+# On the Trail of the Bremen Town Musicians (1973)
+tt0251333
+# Uncle Frank (2020)
+tt11327514
+# Remember Me (2010)
+tt1403981
+# Miracle in Cell No. 7 (2013)
+tt2659414
+# Official Secrets (2019)
+tt5431890
+# Pardon (2005)
+tt0425333
+# John Adams (2008)
+tt0472027
+# Snowden (2016)
+tt3774114
+# The Half of It (2020)
+tt9683478
+# Olive Kitteridge (2014)
+tt3012698
+# Life in a Day (2011)
+tt1687247
+# Vacation (2015)
+tt1524930
+# The Light Between Oceans (2016)
+tt2547584
+# Inside Out 2 (2024)
+tt22022452
+# The Outfit (2022)
+tt14114802
+# Justice League Dark: Apokolips War (2020)
+tt11079148
+# The Judge (2014)
+tt1872194
+# A Silent Voice: The Movie (2016)
+tt5323662
+# Collapse (2009)
+tt1503769
+# Searching for Sugar Man (2012)
+tt2125608
+# A Simple Favor (2018)
+tt7040874
+# BlackBerry (2023)
+tt21867434
+# Life and a Day (2016)
+tt5460658
+# Mommy Dead and Dearest (2017)
+tt6442978
+# Sherlock: The Blind Banker
+tt1664529
+# Arco (2025)
+tt14883538
+# Front of the Class (2008)
+tt1292594
+# Extremely Loud & Incredibly Close (2011)
+tt0477302
+# Being Elmo: A Puppeteer's Journey (2011)
+tt1787660
+# Boys (2014)
+tt3318220
+# The Closet (2001)
+tt0243493
+# Anthropoid (2016)
+tt4190530
+# Cast Away (2000)
+tt0162222
+# Experimenter (2015)
+tt3726704
+# The Curious Case of Benjamin Button (2008)
+tt0421715
+# The Class (2007)
+tt0988108
