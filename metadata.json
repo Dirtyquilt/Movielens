@@ -1,0 +1,6 @@
+{
+  "name": "MovieLens Addon",
+  "description": "Stremio-compatible Node.js addon serving personal MovieLens recommendations for Cloud Run.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

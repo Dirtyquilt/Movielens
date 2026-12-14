@@ -1,0 +1,17 @@
+node_modules
+npm-debug.log
+resolved-cache.json
+.git
+.gitignore
+.env
+.env.example
+app
+gradle
+public
+gradlew
+build.gradle.kts
+settings.gradle.kts
+gradle.properties
+debug.keystore
+debug.keystore.base64
+metadata.json

@@ -1,0 +1,75 @@
+# MovieLens top picks (pages 1-2). Order = MovieLens order.
+# Lines starting with # are ignored. Years help pick the right film.
+The Odyssey (2026)
+Bohemian Rhapsody (2018)
+You Can See Everything
+CODA (2021)
+The Father (2020)
+Obsession
+Life Is Beautiful (1997)
+The Trial of the Chicago 7 (2020)
+1917 (2019)
+I Swear (2025)
+Lion (2016)
+Just Mercy (2019)
+Once (2007)
+Wonder (2017)
+Sherlock: The Abominable Bride (2016)
+Capernaum (2018)
+A Man Called Ove (2015)
+Rain Man (1988)
+A Beautiful Mind (2001)
+The Rescue (2021)
+Garden State (2004)
+Catch Me If You Can (2002)
+12 Years a Slave (2013)
+Captain Fantastic (2016)
+The Way Way Back (2013)
+Juno (2007)
+50/50 (2011)
+The Dawn Wall (2017)
+Close (2022)
+Toy Story 3 (2010)
+Molly's Game (2017)
+I Want to Eat Your Pancreas (2017)
+The Big Short (2015)
+King Richard (2021)
+Wake Up Dead Man: A Knives Out Mystery (2025)
+Piper (2016)
+I Origins (2014)
+Missing (2023)
+The Wolf of Wall Street (2013)
+Won't You Be My Neighbor? (2018)
+Gifted (2017)
+Rush (2013)
+David Attenborough: A Life on Our Planet (2020)
+
+# --- page 3 ---
+BlacKkKlansman (2018)
+Attack on Titan: THE LAST ATTACK (2024)
+Spider-Man: Brand New Day (2026)
+Dark Waters (2019)
+Jerry & Marge Go Large (2022)
+Where the Crawdads Sing (2022)
+The Boy in the Striped Pyjamas (2008)
+The Banker (2020)
+Walk the Line (2005)
+Serial (Bad) Weddings (2014)
+The Inventor: Out for Blood in Silicon Valley (2019)
+I Am Sam (2001)
+Ford v Ferrari (2019)
+Bridge of Spies (2015)
+The Promised Land
+Tangerines (2013)
+Ray (2004)
+Elite Squad: The Enemy Within (2010)
+The Help (2011)
+Love, Simon (2018)
+
+# TV series / episodes (need a series catalog, so disabled for now):
+# Band of Brothers
+# Adolescence
+# The Night Of
+# The Jinx: The Life and Deaths of Robert Durst
+# Making a Murderer
+# Sherlock: The Final Problem
